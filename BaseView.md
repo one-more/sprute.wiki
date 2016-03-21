@@ -45,3 +45,31 @@ class CoolView extends BaseView {
 Обертка для `this.$el.find`
 
 #### render
+Интерфейсный метод. Должен быть реализован классом-потомком.
+
+#### remove
+Удаляет DOM эелемент.
+
+#### setTemplateDir
+Устанавливает директории, где хранятся шаблоны.
+````js
+//add one directory
+this.setTemplateDir(theme.templatesPath+'/some-dir')
+
+//add array of directories
+this.setTemplateDir([
+    theme.templatesPath+'/some-dir',
+    theme.templatesPath+'/some-other-dir'
+])
+````
+
+#### addTemplateDir
+Добавляет директорию к списку директорий, в которых хранятся шаблоны.
+
+#### getTemplate
+Принимает на вход название файла шаблона и хэш с данными, возвращает скомпилированный шаблон. Для компиляции шаблонов используется компонент [templateEngine](https://github.com/one-more/sprute/wiki/%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-templateEngine)
+````js
+render() {
+     return this.getTemplate('index.tpl.html', { someVar: 1 })
+}
+````
