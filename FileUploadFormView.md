@@ -1,0 +1,1 @@
+Класс расширяет [FormView](https://github.com/one-more/sprute/wiki/FormView). Переопределяет методы сериализации и отправки данных форм с типом содержимого [multipart/form-data](https://ru.wikipedia.org/wiki/Multipart/form-data)
