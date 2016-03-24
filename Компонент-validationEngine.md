@@ -1,1 +1,1 @@
-Возвращает используемый в приложении движок валидации. Текущая реализация использует [livr](https://github.com/koorchik/js-validator-livr)
+Возвращает используемый в приложении движок валидации. Текущая реализация использует [LIVR](https://github.com/koorchik/js-validator-livr)
