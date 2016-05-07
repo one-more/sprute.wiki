@@ -24,7 +24,7 @@ domDocument.setBlock('main', html)
 domDocument.setMeta([
     new meta.Description('cool page description'),
     new meta.Keywords(['cool', 'page', 'keywords'])
-].reduce((meta, obj) => `${meta}\n${obj.toString()}`, ''));
+]);
 ````
 
 #### initViews
