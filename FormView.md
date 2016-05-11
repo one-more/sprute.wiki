@@ -34,3 +34,9 @@ onSuccess, onError, onValidationError.
 
 #### onValidationError
 Метод вызывается при ошибках валидации.
+
+#### showProgress
+Принимает на вход объект XMLHttpRequest. Метод вызывается перед отправкой запроса.
+
+#### hideProgress
+Метод вызывается при получении ответа с сервера.
