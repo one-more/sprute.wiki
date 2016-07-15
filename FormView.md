@@ -40,3 +40,6 @@ onSuccess, onError, onValidationError.
 
 #### hideProgress
 Метод вызывается при получении ответа с сервера.
+
+#### waitForDependencies
+Метод возвращает Promise.
